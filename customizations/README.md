@@ -1,6 +1,6 @@
 # customizations/
 
-Files layered on top of the `npm create cloudflare@latest --framework=tanstack-start` scaffold output. Organized **per install-step** so each step's templates, code, and tests stay collocated.
+Files layered on top of the `npm create cloudflare@2 --framework=tanstack-start` scaffold output. Organized **per install-step** so each step's templates, code, and tests stay collocated.
 
 ## Convention
 

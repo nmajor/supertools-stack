@@ -107,7 +107,7 @@
 // `wrangler dev` on 8787. See customizations/SCAFFOLD-NOTES.md.
 //
 // ─── Scaffold cache (--reuse-scaffold) ─────────────────────────────────────
-// The L1 scaffold step (`npm create cloudflare@latest --framework=tanstack-start`)
+// The L1 scaffold step (`npm create cloudflare@2 --framework=tanstack-start`)
 // dominates run time at ~3 minutes. For local iteration on later install
 // steps, `--reuse-scaffold` caches the post-scaffold project tree under
 // ${os.tmpdir()}/sts-scaffold-cache/<hash>/ and restores it on subsequent

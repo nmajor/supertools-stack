@@ -21,7 +21,7 @@ jobs:
       - name: Run refresh
         run: node scripts/refresh.mjs
       - name: Run test suite
-        # In v0.1 the install runs `npm create cloudflare@latest` which makes
+        # In v0.1 the install runs `npm create cloudflare@2` which makes
         # outbound network calls — this job verifies the harness end-to-end.
         run: node scripts/test.mjs
       - name: Commit + push if changed

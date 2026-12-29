@@ -1,10 +1,12 @@
-// 00-scaffold — runs `npm create cloudflare@latest --framework=tanstack-start`
+// 00-scaffold — runs `npm create cloudflare@2 --framework=tanstack-start`
 // against the target directory.
 //
 // IMPORTANT (C3 v2.68.1, May 2026): do NOT pass --accept-defaults or
 // --lang=ts. --accept-defaults silently overrides --framework, leading C3 to
 // scaffold a generic Hello World Worker instead of TanStack Start. The
 // framework dispatcher fills in lang/defaults itself via @tanstack/create-start.
+//
+// Pinned to major version 2: version 3 retired the scaffolder.
 //
 // See customizations/SCAFFOLD-NOTES.md.
 
@@ -38,12 +40,12 @@ export async function detect(ctx) {
 }
 
 export async function apply(ctx) {
-  console.log('  Running `npm create cloudflare@latest --framework=tanstack-start`...');
+  console.log('  Running `npm create cloudflare@2 --framework=tanstack-start`...');
   await fs.mkdir(ctx.parent, { recursive: true });
   await runCmd(
     'npm',
     [
-      'create', 'cloudflare@latest',
+      'create', 'cloudflare@2',
       '--', ctx.projectName,
       '--category=web-framework',
       '--framework=tanstack-start',
