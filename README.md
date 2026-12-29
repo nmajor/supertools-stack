@@ -53,6 +53,18 @@ A codex-supervised variant is stubbed out at `./codex-install.sh` — the intent
 - **Local install** auto-refreshes at most once every 7 days (gated by `.last-refresh`).
 - Both paths use the same `scripts/test.mjs` as the gate. Refresh only commits if tests pass.
 
+## Email
+
+A project uses three kinds of mail and never mixes them:
+
+| Kind | Addresses | Path |
+|---|---|---|
+| App mail: sign-in links, resets, receipts | `email.<domain>`, replies to `support@<domain>` | This app → Ahasend. Set `EMAIL_FROM_DOMAIN` and `EMAIL_REPLY_TO`. |
+| Support | `support@`, `contact@`, `privacy@` on the root domain | Cloudflare Email Routing → Chatwoot, and back out through Cloudflare Email Sending. Set up by [supertools-design](https://github.com/nmajor/supertools-design) skills 07 and 08. |
+| Outreach | None here | Not part of the stack. Never send it through Ahasend or Cloudflare: a complaint there would take down app and support mail. |
+
+The app holds no mailbox passwords and never speaks IMAP or SMTP.
+
 ## Layout
 
 | Path | Purpose |

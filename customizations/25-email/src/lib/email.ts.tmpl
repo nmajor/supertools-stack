@@ -13,6 +13,7 @@
 //   email:   EMAIL_FROM_ADDRESS  (full override)
 //          | noreply@${EMAIL_FROM_DOMAIN}
 //   name:    EMAIL_FROM_NAME     (defaults to PROJECT_NAME baked in at install)
+//   replies: EMAIL_REPLY_TO      (the support address, e.g. support@<root-domain>)
 //
 // Set EMAIL_FROM_DOMAIN to a domain registered + verified with Ahasend (see
 // supertools-design's 80-email concern, which writes AHASEND_FROM_DOMAIN —
@@ -56,6 +57,7 @@ export interface EmailEnv {
   EMAIL_FROM_DOMAIN?: string;
   EMAIL_FROM_ADDRESS?: string;
   EMAIL_FROM_NAME?: string;
+  EMAIL_REPLY_TO?: string;
 }
 
 /**
@@ -110,6 +112,7 @@ export function getEmailTransport(e: EmailEnv): EmailTransport {
     e.AHASEND_SECRET_KEY,
     e.AHASEND_ACCOUNT_ID,
     defaultFrom,
+    e.EMAIL_REPLY_TO?.trim() || undefined,
   );
 }
 

@@ -52,6 +52,7 @@ This document is the complete briefing for an agent picking up this work cold. R
 | Analytics | **Rybbit** (self-hosted) | User chose explicitly |
 | Email | **Ahasend** | User chose explicitly |
 | Support chat | **Chatwoot** | User switched from Crisp mid-conversation |
+| Support addresses | **Cloudflare Email Routing + Email Sending**, into Chatwoot | No mailboxes or per-project mail logins. Outreach mail stays on a separate provider. See README → Email |
 | Package manager | **npm** | Not pnpm — pnpm isn't available in many envs and the v0.1 scaffolder uses npm |
 | Domain pattern | `www.<domain>` with naked → www redirect | Handled in supertools-design later, NOT here |
 
