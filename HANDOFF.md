@@ -3,7 +3,7 @@
 This document is the complete briefing for an agent picking up this work cold. Read top-to-bottom before doing anything. After reading this, also read:
 
 - [README.md](README.md) — user-facing intro
-- [customizations/SCAFFOLD-NOTES.md](customizations/SCAFFOLD-NOTES.md) — what `npm create cloudflare@latest --framework=tanstack-start` actually produces, including the real bugs in C3 v2.68.1
+- [customizations/SCAFFOLD-NOTES.md](customizations/SCAFFOLD-NOTES.md) — what `npm create cloudflare@2 --framework=tanstack-start` actually produces, including the real bugs in C3 v2.68.1
 - [customizations/README.md](customizations/README.md) — per-step customizations layout
 - [scripts/install-steps/_step-lib.mjs](scripts/install-steps/_step-lib.mjs) and [00-scaffold.mjs](scripts/install-steps/00-scaffold.mjs) — the install-step contract by example
 

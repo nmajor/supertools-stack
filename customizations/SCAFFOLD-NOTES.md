@@ -1,11 +1,11 @@
-# Scaffold survey — what `npm create cloudflare@latest --framework=tanstack-start` actually produces
+# Scaffold survey — what `npm create cloudflare@2 --framework=tanstack-start` actually produces
 
 Captured against `create-cloudflare` **v2.68.1** (May 2026). Re-run `node scripts/test.mjs` after each C3 release to detect drift.
 
 ## The working invocation
 
 ```sh
-npm create cloudflare@latest <project-name> -- \
+npm create cloudflare@2 <project-name> -- \
   --category=web-framework \
   --framework=tanstack-start \
   --no-deploy \

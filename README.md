@@ -18,7 +18,7 @@ grep -H '^export const provides' scripts/install-steps/*.mjs  # what each step c
 
 | Step | Provides |
 |---|---|
-| `00-scaffold` | TanStack Start app via C3 (`npm create cloudflare@latest`), `wrangler.jsonc` |
+| `00-scaffold` | TanStack Start app via C3 (`npm create cloudflare@2`), `wrangler.jsonc` |
 | `10-db` | D1 binding, Drizzle ORM, Better Auth schema with cascade FKs |
 | `15-foundation` | structured logging, request IDs, security headers, error pages |
 | `20-auth` | Better Auth server, auth routes, sign-in / sign-up pages |
