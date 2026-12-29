@@ -23,6 +23,7 @@ export class AhasendTransport implements EmailTransport {
     private readonly secretKey: string,
     private readonly accountId: string,
     private readonly defaultFrom: { email: string; name: string },
+    private readonly replyTo?: string,
   ) {}
 
   async send(message: EmailMessage): Promise<{ id: string }> {
@@ -33,6 +34,10 @@ export class AhasendTransport implements EmailTransport {
     // language email-sending callers think in; we map at the boundary here.
     const payload = {
       from: this.defaultFrom,
+      // Replies are support requests, so they must reach a person.
+      ...(this.replyTo
+        ? { reply_to: { email: this.replyTo, name: this.defaultFrom.name } }
+        : {}),
       recipients: [{ email: message.to }],
       subject: message.subject,
       text_content: message.text,
