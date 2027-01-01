@@ -61,7 +61,7 @@ A project uses three kinds of mail and never mixes them:
 |---|---|---|
 | App mail: sign-in links, resets, receipts | `email.<domain>`, replies to `support@<domain>` | This app → Ahasend. Set `EMAIL_FROM_DOMAIN` and `EMAIL_REPLY_TO`. |
 | Support | `support@`, `contact@`, `privacy@` on the root domain | Cloudflare Email Routing → Chatwoot, and back out through Cloudflare Email Sending. Set up by [supertools-design](https://github.com/nmajor/supertools-design) skills 07 and 08. |
-| Outreach | None here | Not part of the stack. Never send it through Ahasend or Cloudflare: a complaint there would take down app and support mail. |
+| Outreach | `nick@` on the root domain, if the project does outreach | Not part of the stack. It goes through one shared Google inbox: see the [outreach guide](https://github.com/nmajor/support-inbox/blob/main/docs/outreach-email.md). Never send it through Ahasend or Cloudflare: a complaint there would take down app and support mail. |
 
 The app holds no mailbox passwords and never speaks IMAP or SMTP.
 
